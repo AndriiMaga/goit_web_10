@@ -1,0 +1,15 @@
+{% extends 'quotes/base.html' %}
+
+{% block content %}
+<h2>{{ author.fullname }}</h2>
+
+<p>{{ author.born_date }} — {{ author.born_location }}</p>
+<p>{{ author.description }}</p>
+
+<hr>
+
+{% for quote in quotes %}
+  <p>"{{ quote.quote }}"</p>
+{% endfor %}
+
+{% endblock %}
